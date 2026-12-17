@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+/* Exact #0c0c0e studio obsidian ramp matched pixel-for-pixel to the 72 Nano Banana WebP frames */
+:root {
+  --bg-deep: #08080a;
+  --bg: #0c0c0e;
+  --surface: #131317;
+  --surface-raised: #1c1c22;
+  --ink: #f4f1ec;
+  --ink-secondary: #b0aba3;
+  --muted: #827d76;
+  --hairline: rgba(244, 241, 236, 0.09);
+  --hairline-strong: rgba(244, 241, 236, 0.18);
+  --accent: #c85472;
+  --accent-hover: #d86784;
+  --accent-tint: rgba(200, 84, 114, 0.14);
+  --btn-primary-bg: #f4f1ec;
+  --btn-primary-ink: #0c0c0e;
+  --positive: #4cc38a;
+  --shadow-float: 0 20px 50px rgba(0, 0, 0, 0.55);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: "Instrument Sans", system-ui, -apple-system, sans-serif;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg);
+    color: var(--ink);
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: var(--accent);
+    color: #ffffff;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+}
+
+.font-mono-tech {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.keycap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 6px;
+  border: 1px solid var(--hairline-strong);
+  background-color: var(--surface-raised);
+  color: var(--ink-secondary);
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 11px;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.btn-top-highlight {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
