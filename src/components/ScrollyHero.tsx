@@ -43,18 +43,22 @@ export default function ScrollyHero() {
   // Beat 1 (0% -> 24%): Hero headline on left while Arunavo stands full-height on right
   const beat1Opacity = useTransform(scrollYProgress, [0, 0.17, 0.24], [1, 1, 0]);
   const beat1Y = useTransform(scrollYProgress, [0, 0.24], [0, -36]);
+  const beat1PointerEvents = useTransform(beat1Opacity, (v) => (v > 0.1 ? "auto" : "none"));
 
   // Beat 2 (28% -> 52%): Left editorial card as Frame 2 dollies in
   const beat2Opacity = useTransform(scrollYProgress, [0.26, 0.33, 0.47, 0.54], [0, 1, 1, 0]);
   const beat2Y = useTransform(scrollYProgress, [0.26, 0.33, 0.54], [28, 0, -28]);
+  const beat2PointerEvents = useTransform(beat2Opacity, (v) => (v > 0.1 ? "auto" : "none"));
 
   // Beat 3 (58% -> 80%): Right editorial card as Frame 3 close-up shifts left
   const beat3Opacity = useTransform(scrollYProgress, [0.57, 0.64, 0.76, 0.83], [0, 1, 1, 0]);
   const beat3Y = useTransform(scrollYProgress, [0.57, 0.64, 0.83], [28, 0, -28]);
+  const beat3PointerEvents = useTransform(beat3Opacity, (v) => (v > 0.1 ? "auto" : "none"));
 
   // Beat 4 (85% -> 99%): Centered handoff over moody backlit Frame 4
   const beat4Opacity = useTransform(scrollYProgress, [0.84, 0.91, 0.99], [0, 1, 0.3]);
   const beat4Y = useTransform(scrollYProgress, [0.84, 0.92], [24, 0]);
+  const beat4PointerEvents = useTransform(beat4Opacity, (v) => (v > 0.1 ? "auto" : "none"));
 
   const scrollCueOpacity = useTransform(scrollYProgress, [0, 0.08], [1, 0]);
   const scrubBarScale = useTransform(smoothProgress, [0, 1], [0, 1]);
@@ -201,7 +205,7 @@ export default function ScrollyHero() {
 
         {/* BEAT 1: Hero Opening (Left aligned, Arunavo full-height on right) */}
         <motion.div
-          style={{ opacity: beat1Opacity, y: beat1Y }}
+          style={{ opacity: beat1Opacity, y: beat1Y, pointerEvents: beat1PointerEvents }}
           className="absolute inset-0 z-10 flex items-end lg:items-center pb-16 lg:pb-0 pointer-events-none"
         >
           <div className="mx-auto w-full max-w-6xl px-6">
@@ -314,7 +318,7 @@ export default function ScrollyHero() {
 
         {/* BEAT 2: Left narrative card as Frame 2 dollies closer on right */}
         <motion.div
-          style={{ opacity: beat2Opacity, y: beat2Y }}
+          style={{ opacity: beat2Opacity, y: beat2Y, pointerEvents: beat2PointerEvents }}
           className="absolute inset-0 z-10 flex items-end lg:items-center pb-24 lg:pb-0 pointer-events-none"
         >
           <div className="mx-auto w-full max-w-6xl px-6">
@@ -338,7 +342,7 @@ export default function ScrollyHero() {
 
         {/* BEAT 3: Right narrative card as Frame 3 close-up shifts left */}
         <motion.div
-          style={{ opacity: beat3Opacity, y: beat3Y }}
+          style={{ opacity: beat3Opacity, y: beat3Y, pointerEvents: beat3PointerEvents }}
           className="absolute inset-0 z-10 flex items-end lg:items-center pb-20 lg:pb-0 pointer-events-none"
         >
           <div className="mx-auto w-full max-w-6xl px-6">
@@ -375,7 +379,7 @@ export default function ScrollyHero() {
 
         {/* BEAT 4: Atmospheric centered transition into below-the-fold sections */}
         <motion.div
-          style={{ opacity: beat4Opacity, y: beat4Y }}
+          style={{ opacity: beat4Opacity, y: beat4Y, pointerEvents: beat4PointerEvents }}
           className="absolute inset-0 z-10 flex items-end justify-center pb-20 pointer-events-none"
         >
           <div className="text-center px-6">
