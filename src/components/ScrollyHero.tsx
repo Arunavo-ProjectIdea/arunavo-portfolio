@@ -205,8 +205,13 @@ export default function ScrollyHero() {
 
         {/* BEAT 1: Hero Opening (Left aligned, Arunavo full-height on right) */}
         <motion.div
-          style={{ opacity: beat1Opacity, y: beat1Y, pointerEvents: beat1PointerEvents }}
-          className="absolute inset-0 z-10 flex items-end lg:items-center pb-16 lg:pb-0 pointer-events-none"
+          style={{ 
+            opacity: beat1Opacity, 
+            y: beat1Y, 
+            pointerEvents: beat1PointerEvents,
+            zIndex: useTransform(beat1Opacity, (v) => (v > 0 ? 10 : 0))
+          }}
+          className="absolute inset-0 flex items-end lg:items-center pb-16 lg:pb-0 pointer-events-none"
         >
           <div className="mx-auto w-full max-w-6xl px-6">
             <div className="max-w-[460px] pointer-events-auto">
@@ -318,8 +323,13 @@ export default function ScrollyHero() {
 
         {/* BEAT 2: Left narrative card as Frame 2 dollies closer on right */}
         <motion.div
-          style={{ opacity: beat2Opacity, y: beat2Y, pointerEvents: beat2PointerEvents }}
-          className="absolute inset-0 z-10 flex items-end lg:items-center pb-24 lg:pb-0 pointer-events-none"
+          style={{ 
+            opacity: beat2Opacity, 
+            y: beat2Y, 
+            pointerEvents: beat2PointerEvents,
+            zIndex: useTransform(beat2Opacity, (v) => (v > 0 ? 10 : 0))
+          }}
+          className="absolute inset-0 flex items-end lg:items-center pb-24 lg:pb-0 pointer-events-none"
         >
           <div className="mx-auto w-full max-w-6xl px-6">
             <div className="max-w-md rounded-2xl border border-[var(--hairline-strong)] bg-[#0c0c0e]/75 backdrop-blur-md p-6 sm:p-7 pointer-events-auto">
@@ -342,8 +352,13 @@ export default function ScrollyHero() {
 
         {/* BEAT 3: Right narrative card as Frame 3 close-up shifts left */}
         <motion.div
-          style={{ opacity: beat3Opacity, y: beat3Y, pointerEvents: beat3PointerEvents }}
-          className="absolute inset-0 z-10 flex items-end lg:items-center pb-20 lg:pb-0 pointer-events-none"
+          style={{ 
+            opacity: beat3Opacity, 
+            y: beat3Y, 
+            pointerEvents: beat3PointerEvents,
+            zIndex: useTransform(beat3Opacity, (v) => (v > 0 ? 10 : 0))
+          }}
+          className="absolute inset-0 flex items-end lg:items-center pb-20 lg:pb-0 pointer-events-none"
         >
           <div className="mx-auto w-full max-w-6xl px-6">
             <div className="lg:ml-auto max-w-[440px] rounded-2xl border border-[var(--hairline-strong)] bg-[#0c0c0e]/80 backdrop-blur-md p-6 sm:p-7 pointer-events-auto">
@@ -379,8 +394,13 @@ export default function ScrollyHero() {
 
         {/* BEAT 4: Atmospheric centered transition into below-the-fold sections */}
         <motion.div
-          style={{ opacity: beat4Opacity, y: beat4Y, pointerEvents: beat4PointerEvents }}
-          className="absolute inset-0 z-10 flex items-end justify-center pb-20 pointer-events-none"
+          style={{ 
+            opacity: beat4Opacity, 
+            y: beat4Y, 
+            pointerEvents: beat4PointerEvents,
+            zIndex: useTransform(beat4Opacity, (v) => (v > 0 ? 10 : 0))
+          }}
+          className="absolute inset-0 flex items-end justify-center pb-20 pointer-events-none"
         >
           <div className="text-center px-6">
             <p className="font-mono-tech text-xs text-[var(--muted)] mb-2">
