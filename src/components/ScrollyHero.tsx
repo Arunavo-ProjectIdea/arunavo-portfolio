@@ -250,7 +250,7 @@ export default function ScrollyHero() {
                 initial={{ opacity: 0, y: 14 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.55, delay: 0.3, ease: EASE }}
-                className="mt-7 flex flex-wrap items-center gap-3"
+                className="mt-7 flex flex-wrap items-center gap-3 pointer-events-auto"
               >
                 <a
                   href={PROFILE.cvPath}
@@ -318,7 +318,7 @@ export default function ScrollyHero() {
           className="absolute inset-0 z-10 flex items-end lg:items-center pb-24 lg:pb-0 pointer-events-none"
         >
           <div className="mx-auto w-full max-w-6xl px-6">
-            <div className="max-w-md rounded-2xl border border-[var(--hairline-strong)] bg-[#0c0c0e]/75 backdrop-blur-md p-6 sm:p-7">
+            <div className="max-w-md rounded-2xl border border-[var(--hairline-strong)] bg-[#0c0c0e]/75 backdrop-blur-md p-6 sm:p-7 pointer-events-auto">
               <div className="flex items-center gap-2.5 mb-3">
                 <span className="keycap">01</span>
                 <span className="text-xs font-mono-tech text-[var(--accent)]">
