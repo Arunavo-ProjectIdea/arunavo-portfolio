@@ -44,19 +44,33 @@ export const PROFILE = {
   heroHeadline: "AI agents, workflow automation, and full-stack web apps",
   heroSubhead:
     "CSE undergraduate at East West University in Dhaka. I own the product idea, architecture direction, specs, prompts, and testing while directing AI coding agents to ship full-stack software and automation tools.",
+  languages: "Bangla (Native) · English (Professional)",
   education: [
     {
       school: "East West University",
       degree: "B.Sc. in Computer Science and Engineering",
       period: "2023 – Present",
-      note: "Coursework in software engineering and UI/UX design, plus ongoing undergraduate research.",
+      note: "Relevant coursework: Software Engineering (CSE412), Systems Analysis & Design (CSE347), Computer Networks (CSE405), UI/UX Design, and Capstone Research (CSE400B).",
     },
     {
       school: "Willes Little Flower School & College",
-      degree: "Higher Secondary (HSC) and Secondary School (SSC)",
-      period: "HSC 2021 · SSC 2018",
-      note: "Completed both school and college education in Dhaka.",
+      degree: "Higher Secondary Certificate (HSC)",
+      period: "Completed 2021",
+      note: "Completed higher secondary education in Dhaka, Bangladesh.",
     },
+    {
+      school: "Willes Little Flower School & College",
+      degree: "Secondary School Certificate (SSC)",
+      period: "Completed 2018",
+      note: "Completed secondary school education in Dhaka, Bangladesh.",
+    },
+  ],
+  technicalInterests: [
+    "Agentic AI Software Workflows",
+    "Autonomous Web & Browser Automation",
+    "Local-First LLM Developer Tooling",
+    "Interactive Full-Stack Product Engineering",
+    "Applied Clinical Machine Learning",
   ],
 };
 
@@ -88,18 +102,31 @@ export const CORE_STRENGTHS = [
 ];
 
 export const ECOSYSTEM_TOOLS = [
+  "Python",
+  "TypeScript",
+  "JavaScript",
+  "SQL",
   "Antigravity",
   "Claude Code",
   "MCP",
-  "Playwright",
   "Ollama",
+  "LiteLLM",
+  "Vercel AI SDK",
   "Groq",
   "Next.js",
-  "TypeScript",
   "React",
+  "FastAPI",
+  "Playwright",
+  "Scrapling",
   "Tailwind CSS",
-  "Python",
+  "Three.js",
+  "Framer Motion",
   "Supabase",
+  "PostgreSQL",
+  "SQLite",
+  "tree-sitter",
+  "Vitest",
+  "Docker",
   "Git",
   "Vercel",
 ];
@@ -272,10 +299,10 @@ export const PROJECTS: ProjectItem[] = [
       "Conceived the product workflow, 4-tier fetch fallback, and safety requirements; directed AI coding agents to build, debug, and test the CLI, API, and dashboard.",
     highlights: [
       "Zero-URL prompt-to-scrape workflow backed by local Ollama or cloud LLM APIs",
-      "4-tier fallback chain from lightweight HTTP up to Playwright Stealth browser automation",
-      "Crash-recoverable checkpoints, standalone script export, and an 8-tab live SSE dashboard",
+      "4-tier fallback chain from Scrapling Fast HTTP up to Playwright Stealth browser automation",
+      "Crash-recoverable SQLite checkpoints, 8-tab live SSE dashboard, and 17/17 passing tests",
     ],
-    tools: ["AI agents", "Playwright", "Ollama", "Python", "Web automation"],
+    tools: ["AI agents", "FastAPI", "Playwright", "Scrapling", "Ollama", "Python", "Docker"],
     githubUrl: "https://github.com/Arunavo-ProjectIdea/HyperCrawl",
   },
   {

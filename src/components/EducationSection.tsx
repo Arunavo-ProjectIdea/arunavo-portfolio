@@ -34,7 +34,10 @@ export default function EducationSection() {
           className="rounded-2xl border border-[var(--hairline)] bg-[var(--surface)] p-5 sm:p-6 space-y-6"
         >
           {PROFILE.education.map((edu) => (
-            <div key={edu.school} className="pl-4 border-l border-[var(--hairline-strong)]">
+            <div
+              key={`${edu.school}-${edu.degree}`}
+              className="pl-4 border-l border-[var(--hairline-strong)]"
+            >
               <span className="font-mono-tech text-xs text-[var(--muted)]">{edu.period}</span>
               <h3 className="mt-1 text-base font-medium text-[var(--ink)]">{edu.school}</h3>
               <p className="text-sm text-[var(--ink-secondary)]">{edu.degree}</p>
@@ -42,9 +45,34 @@ export default function EducationSection() {
             </div>
           ))}
 
-          <div className="pt-4 border-t border-[var(--hairline)] flex items-center justify-between text-xs text-[var(--muted)]">
-            <span>Language</span>
-            <span className="text-[var(--ink)]">English · Professional</span>
+          <div className="pt-4 border-t border-[var(--hairline)] flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--muted)]">
+            <span>Languages</span>
+            <span className="text-[var(--ink)]">{PROFILE.languages}</span>
+          </div>
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 14 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.42, delay: 0.04, ease: EASE }}
+          className="rounded-2xl border border-[var(--hairline)] bg-[var(--surface)] p-5 sm:p-6"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <h3 className="text-sm font-medium text-[var(--ink)]">
+              Technical &amp; research interests
+            </h3>
+            <span className="font-mono-tech text-xs text-[var(--muted)]">Focus areas</span>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {PROFILE.technicalInterests.map((interest) => (
+              <span
+                key={interest}
+                className="px-2.5 py-1 rounded-[6px] border border-[var(--hairline)] bg-[var(--bg)] text-xs text-[var(--ink-secondary)]"
+              >
+                {interest}
+              </span>
+            ))}
           </div>
         </motion.div>
 
