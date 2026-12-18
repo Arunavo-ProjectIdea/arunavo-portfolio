@@ -61,7 +61,7 @@ export const PROFILE = {
     {
       school: "Willes Little Flower School & College",
       degree: "Secondary School Certificate (SSC)",
-      period: "Completed 2018",
+      period: "Completed 2019",
       note: "Completed secondary school education in Dhaka, Bangladesh.",
     },
   ],
